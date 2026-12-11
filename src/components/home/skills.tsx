@@ -506,7 +506,7 @@ export default function Skills() {
               >
                 <div className="relative">
                   <Image
-                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg"
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg"
                     alt="AWS"
                     width={48}
                     height={48}
